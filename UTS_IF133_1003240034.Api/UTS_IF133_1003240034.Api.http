@@ -1,0 +1,6 @@
+@UTS_IF133_1003240034.Api_HostAddress = http://localhost:5149
+
+GET {{UTS_IF133_1003240034.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
